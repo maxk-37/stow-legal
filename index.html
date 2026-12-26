@@ -182,7 +182,7 @@
   <!-- ==================== PRIVACY POLICY ==================== -->
   <div id="privacy" class="page">
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Effective April 16, 2026 &middot; Last updated April 16, 2026</p>
+    <p class="subtitle">Effective April 16, 2026 &middot; Last updated December 26, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>Stow (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;the app&rdquo;) is an iOS envelope budgeting application developed by Max Koumarelas. We built Stow on a foundational principle: <strong>your financial data belongs to you and stays on your device.</strong></p>
@@ -200,18 +200,12 @@
     </ul>
 
     <h2>3. Data Stored on Your Device</h2>
-    <p>All of your budgeting data &mdash; envelopes, transactions, budgets, period history, and settings &mdash; is stored locally on your iPhone using Apple&rsquo;s SwiftData framework. This data never leaves your device unless you explicitly choose to export it (see Section 5) or enable iCloud Sync (see Section 4).</p>
+    <p>All of your budgeting data &mdash; envelopes, transactions, budgets, period history, and settings &mdash; is stored locally on your iPhone using Apple&rsquo;s SwiftData framework. Stow does not send this data anywhere. It leaves your device only if you export it (see Section 5) or if your iPhone is backed up (see Section 4).</p>
     <p>If you delete the app, your local data is permanently removed from the device.</p>
 
-    <h2>4. iCloud Sync (Optional, Premium Feature)</h2>
-    <p>If you subscribe to Stow Premium and enable iCloud Sync in Settings, your budget data is synced across your Apple devices using Apple&rsquo;s CloudKit framework.</p>
-    <ul>
-      <li>Your data is stored in your personal iCloud account, in a CloudKit private database that only you can access.</li>
-      <li>We (the developer) cannot read, access, or retrieve your synced data. Apple&rsquo;s CloudKit private database architecture does not grant developers access to user data.</li>
-      <li>Sync is off by default. You must explicitly enable it.</li>
-      <li>You can disable sync at any time. To remove iCloud data, use iCloud storage management in iOS Settings.</li>
-    </ul>
-    <p>iCloud Sync is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a>.</p>
+    <h2>4. iCloud and Device Backups</h2>
+    <p>Stow does not currently sync your budget between devices. Each iPhone keeps its own Stow data.</p>
+    <p>If you back up your iPhone to iCloud or to a computer, iOS may include Stow&rsquo;s data in that backup. Those backups are managed by you and Apple. We cannot read, access, or retrieve them. iCloud backups are governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a>.</p>
 
     <h2>5. Data Export</h2>
     <p>Stow Premium users can export their data as CSV or PDF files. Export is entirely user-initiated via the iOS share sheet. Exported files are sent wherever you choose (AirDrop, email, Files, etc.). We do not receive a copy of exported data.</p>
@@ -225,13 +219,14 @@
       <li>Purchase and subscription events (e.g., started, renewed, cancelled, expired).</li>
       <li>Basic device metadata (device type, OS version, app version) for subscription diagnostics.</li>
       <li>Subscription status (active, expired, trial, etc.).</li>
+      <li>Your IP address, which is part of any internet request. RevenueCat may use it to estimate the country you are in. Stow itself never sees or stores it.</li>
     </ul>
 
     <h3>6.2 What RevenueCat does not receive</h3>
     <ul>
       <li>Any budget data whatsoever &mdash; no envelopes, transactions, amounts, categories, or financial information of any kind.</li>
       <li>Your name, email address, or Apple ID.</li>
-      <li>Your location, contacts, photos, or any on-device data.</li>
+      <li>Your precise location, contacts, photos, or any on-device data unrelated to your subscription. Stow never asks for location permission.</li>
     </ul>
     <p>RevenueCat&rsquo;s privacy practices are governed by their <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
 
@@ -245,14 +240,14 @@
     <p>Stow does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction). Since Stow does not collect personal information from any user, this risk is inherently minimal. If you believe a child has provided personal information through the app, please contact us.</p>
 
     <h2>10. Data Retention</h2>
-    <p>Your budget data is stored on your device (and optionally in your iCloud account), so you have full control over its retention. Deleting the app removes all local data. To remove iCloud data, manage your iCloud storage through iOS Settings.</p>
+    <p>Your budget data is stored on your device, so you have full control over its retention. Deleting the app removes all local data. Copies in an iCloud or computer backup stay there until you delete or replace that backup.</p>
     <p>RevenueCat retains anonymous subscription records in accordance with their own retention policy.</p>
 
     <h2>11. Your Rights</h2>
     <p>Depending on your jurisdiction (GDPR, CCPA, Australian Privacy Act, and similar frameworks), you may have the right to access, correct, delete, or port your personal data.</p>
     <ul>
       <li><strong>Access &amp; portability:</strong> Use the CSV or PDF export feature (Premium) to obtain a copy of all your data.</li>
-      <li><strong>Deletion:</strong> Delete the app to remove all local data. Manage iCloud data through iOS Settings.</li>
+      <li><strong>Deletion:</strong> Delete the app to remove all local data. Manage any iCloud backups through iOS Settings.</li>
       <li><strong>Correction:</strong> Edit any transaction or envelope directly in the app.</li>
     </ul>
     <p>For rights related to RevenueCat&rsquo;s processing of anonymous subscription data, contact us and we will coordinate on your behalf.</p>
@@ -270,7 +265,7 @@
   <!-- ==================== TERMS OF SERVICE ==================== -->
   <div id="terms" class="page">
     <h1>Terms of Service</h1>
-    <p class="subtitle">Effective April 16, 2026 &middot; Last updated April 16, 2026</p>
+    <p class="subtitle">Effective April 16, 2026 &middot; Last updated December 26, 2026</p>
 
     <h2>1. Agreement to Terms</h2>
     <p>By downloading, installing, or using Stow (&ldquo;the app&rdquo;), you agree to be bound by these Terms of Service (&ldquo;Terms&rdquo;). If you do not agree, do not use the app. Stow is developed and operated by Max Koumarelas (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;).</p>
@@ -287,7 +282,7 @@
     <p>Stow is free to use with core budgeting functionality, subject to certain feature limits (e.g., up to 5 envelopes, monthly period type only, limited history access). The free tier is a fully functional product, not a trial.</p>
 
     <h3>4.2 Premium subscriptions</h3>
-    <p>Stow Premium unlocks additional features including unlimited envelopes, flexible budget periods, full transaction history, reports, data export, iCloud sync, widgets, and appearance customisation. Premium is available as a monthly subscription, an annual subscription, or a one-time lifetime purchase.</p>
+    <p>Stow Premium unlocks additional features including unlimited envelopes, flexible budget periods, full transaction history, reports, data export, widgets, and appearance customisation. Premium is available as a monthly subscription, an annual subscription, or a one-time lifetime purchase.</p>
 
     <h3>4.3 Billing</h3>
     <p>All purchases are processed by Apple through the App Store. Subscription terms, pricing, renewal, cancellation, and refund policies are governed by Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/" target="_blank" rel="noopener">App Store Terms of Service</a>. We do not process payments directly.</p>
@@ -302,8 +297,8 @@
     <p>We may change subscription pricing at any time. Apple will notify you of price increases and require your consent before your next renewal, in accordance with App Store policies.</p>
 
     <h2>5. Your Data &amp; Responsibilities</h2>
-    <p>You are responsible for the accuracy of the data you enter into Stow. Since all budget data is stored locally on your device (and optionally in your iCloud account), you are responsible for maintaining backups. We are not liable for data loss resulting from device failure, app deletion, or iCloud issues.</p>
-    <p>We strongly recommend enabling iCloud Sync (Premium) or periodically exporting your data for safekeeping.</p>
+    <p>You are responsible for the accuracy of the data you enter into Stow. Since all budget data is stored locally on your device, you are responsible for maintaining backups. We are not liable for data loss resulting from device failure, app deletion, or iCloud issues.</p>
+    <p>We strongly recommend backing up your iPhone regularly. Premium users can also export their data for safekeeping.</p>
 
     <h2>6. Acceptable Use</h2>
     <p>You agree not to:</p>
@@ -321,7 +316,7 @@
     <h2>8. Third-Party Services</h2>
     <p>Stow integrates with the following third-party services:</p>
     <ul>
-      <li><strong>Apple (App Store, iCloud/CloudKit):</strong> Governed by Apple&rsquo;s Terms of Service and Privacy Policy.</li>
+      <li><strong>Apple (App Store):</strong> Governed by Apple&rsquo;s Terms of Service and Privacy Policy.</li>
       <li><strong>RevenueCat:</strong> Used for subscription management. Governed by RevenueCat&rsquo;s <a href="https://www.revenuecat.com/terms" target="_blank" rel="noopener">Terms of Service</a> and <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</li>
     </ul>
     <p>We are not responsible for the practices or availability of these third-party services.</p>
